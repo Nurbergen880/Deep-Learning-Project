@@ -1,6 +1,6 @@
 # %% [markdown]
 # # DLC Assignment 1: ransomware detection from storage-access behaviour (RanSAP)
-# **Team:** Alisher Menbay (CS-2404) *(add the second member if working in a pair)*
+# **Team:** Polatov Nurbergen (CS-2411)
 #
 # **Dataset.** The course brief names CIC-IDS2017. Following the instructor's permission to use the diploma topic, this work uses **RanSAP** (Hirano et al., 2022, https://github.com/manabu-hirano/RanSAP, CC BY-ND 4.0). All other requirements are kept.
 # A "flow" here is a **1-second window** of one run; a "session" is one **run**.
